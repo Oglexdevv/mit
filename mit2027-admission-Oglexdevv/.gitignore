@@ -1,0 +1,7 @@
+# Python bytecode and caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Uploaded histories are user data, not source code.
+task4/data/

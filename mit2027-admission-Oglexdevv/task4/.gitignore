@@ -1,0 +1,6 @@
+# Uploaded histories are user data, not source code.
+data/
+
+# Python bytecode and test caches.
+__pycache__/
+*.pyc
